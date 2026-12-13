@@ -1,0 +1,600 @@
+{
+  "site": {
+    "companyName": "PT. AGROBIZ GLOBAL INDO",
+    "location": "Batam Island, Indonesia",
+    "whatsappDisplay": "+62 852-1805-1937",
+    "whatsappNumber": "6285218051937",
+    "email": "sales@agrobizgi.com",
+    "hours": "Mon – Sat: 08:30 – 17:30 WIB"
+  },
+  "hero": {
+    "eyebrow": "Batam Free Trade Zone • Indonesia ↔ Sri Lanka ↔ Global Export",
+    "title": "Direct Sourcing, Wholesale & Global Export of Premium Commodities",
+    "description": "Strategically based in Batam Island, Indonesia, PT. AGROBIZ GLOBAL INDO connects verified farms and estates across Sumatra, Riau, and Sri Lanka directly to wholesale and international export buyers worldwide.",
+    "primaryButton": "Explore Products",
+    "secondaryButton": "Request Export Quote",
+    "image": "",
+    "imageAlt": ""
+  },
+  "highlights": [
+    {
+      "title": "Direct Farm & Estate Sourcing",
+      "detail": "Lampung, Riau & Matale Sri Lanka partners"
+    },
+    {
+      "title": "Wholesale & Container Export",
+      "detail": "Flexible LCL, FCL & bulk MT shipments"
+    },
+    {
+      "title": "Multi-Currency Billing",
+      "detail": "Seamless quotes in USD, IDR & LKR"
+    },
+    {
+      "title": "Quality Graded & Inspected",
+      "detail": "Moisture-checked & export-packed"
+    }
+  ],
+  "sections": [
+    {
+      "type": "home",
+      "visible": true
+    },
+    {
+      "type": "products",
+      "visible": true
+    },
+    {
+      "type": "about",
+      "visible": true
+    },
+    {
+      "type": "process",
+      "visible": true
+    },
+    {
+      "type": "contact",
+      "visible": true
+    }
+  ],
+  "catalog": {
+    "title": "Our Core Products",
+    "description": "Select items to build a custom wholesale quote or inquire directly on WhatsApp. Photos are illustrative; confirm grade, origin, and availability with our trade desk.",
+    "pricingNote": "Private Wholesale & Export Pricing — Request Live Quote",
+    "searchPlaceholder": "Search spices, coconut, coal, electronics, SKU, or origin..."
+  },
+  "products": [
+    {
+      "sku": "SPC-CCA-01",
+      "name": "Ceylon Cinnamon Alba",
+      "category": "Spices",
+      "unit": "kg",
+      "origin": "Sri Lanka • Alba Grade",
+      "description": "Finest hand-rolled Ceylon Cinnamon Alba quills with sweet aroma and ultra-low coumarin.",
+      "image": "assets/uploads/cinnamon-user.jpg",
+      "imageAlt": "Ceylon cinnamon sticks and ground cinnamon.",
+      "priceCurrency": "USD",
+      "showPrice": false
+    },
+    {
+      "sku": "SPC-SBP-02",
+      "name": "Sri Lankan Black Pepper",
+      "category": "Spices",
+      "unit": "kg",
+      "origin": "Sri Lanka • High Piperine",
+      "description": "Sun-dried, bold-grain Sri Lankan black pepper prized for intense pungency and essential oil.",
+      "image": "assets/uploads/black-pepper.jpg",
+      "imageAlt": "Illustrative photo of black peppercorns.",
+      "imageCredit": "Xitop753",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Black_Peppercorns.jpg",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "priceCurrency": "USD",
+      "showPrice": false
+    },
+    {
+      "sku": "SPC-ICL-03",
+      "name": "Indonesian Cloves Lal Pari",
+      "category": "Spices",
+      "unit": "kg",
+      "origin": "Indonesia • Lal Pari",
+      "description": "Hand-picked, oil-rich reddish-brown Indonesian cloves ideal for spice export and distillation.",
+      "image": "assets/uploads/cloves-lal-pari.png",
+      "imageAlt": "Dried Indonesian cloves Lal Pari.",
+      "priceCurrency": "USD",
+      "showPrice": false
+    },
+    {
+      "sku": "SPC-GCD-04",
+      "name": "Green Cardamom",
+      "category": "Spices",
+      "unit": "kg",
+      "origin": "Export Grade • Bold Green",
+      "description": "Aromatic whole green cardamom pods carefully sorted for color, size, and freshness.",
+      "image": "assets/uploads/cardamom-user.png",
+      "imageAlt": "Green cardamom pods with seeds.",
+      "priceCurrency": "USD",
+      "showPrice": false
+    },
+    {
+      "sku": "SPC-NMW-05",
+      "name": "Nutmeg Whole",
+      "category": "Spices",
+      "unit": "kg",
+      "origin": "Indonesia • ABCD / SS",
+      "description": "Sound, well-dried whole Indonesian nutmeg kernels sorted for international food & spice trade.",
+      "image": "assets/uploads/nutmeg-whole-user.png",
+      "imageAlt": "Whole nutmeg kernels beside ground nutmeg.",
+      "priceCurrency": "USD",
+      "showPrice": false
+    },
+    {
+      "sku": "SPC-MAC-06",
+      "name": "Mace / Bunga Pala",
+      "category": "Spices",
+      "unit": "kg",
+      "origin": "Indonesia • Whole Blades",
+      "description": "Premium sun-dried nutmeg aril (Bunga Pala) with vibrant color and warm, rich fragrance.",
+      "image": "assets/uploads/mace-user.jpg",
+      "imageAlt": "Fresh red mace blades in a bag.",
+      "priceCurrency": "USD",
+      "showPrice": false
+    },
+    {
+      "sku": "SPC-TUR-38",
+      "name": "Dried Turmeric",
+      "category": "Spices",
+      "unit": "kg",
+      "origin": "Indonesia • Specifications on request",
+      "description": "Dried turmeric for wholesale and export inquiries. Contact the trade desk for cut, grade, moisture, packaging, and current availability.",
+      "image": "assets/uploads/dried-turmeric-user.png",
+      "imageAlt": "Dried turmeric fingers.",
+      "priceCurrency": "USD",
+      "showPrice": false
+    },
+    {
+      "sku": "SPC-ARC-07",
+      "name": "Areca Nut / Pinang",
+      "category": "Spices",
+      "unit": "kg",
+      "origin": "Sumatra • Split / Whole",
+      "description": "Well-cured Indonesian betel/areca nuts graded for moisture and clean cut for bulk export.",
+      "image": "assets/uploads/areca-nut.png",
+      "imageAlt": "Areca nuts in a person's hand.",
+      "priceCurrency": "USD",
+      "showPrice": false
+    },
+    {
+      "sku": "COF-BNS-18",
+      "name": "Coffee Beans",
+      "category": "Coffee & Cocoa",
+      "unit": "kg",
+      "origin": "Origin and grade on request",
+      "description": "Contact the trade desk for coffee bean origin, grade, processing, and current availability.",
+      "image": "assets/uploads/coffee-beans.jpg",
+      "imageAlt": "Illustrative photo of roasted coffee beans.",
+      "imageCredit": "MarkSweep",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Roasted_coffee_beans.jpg",
+      "imageLicense": "Public domain",
+      "imageLicenseUrl": "",
+      "priceCurrency": "USD",
+      "showPrice": false
+    },
+    {
+      "sku": "COC-CAC-19",
+      "name": "Cocoa Beans",
+      "category": "Coffee & Cocoa",
+      "unit": "kg",
+      "origin": "Origin and grade on request",
+      "description": "Contact the trade desk for cocoa bean origin, grade, processing, and current availability.",
+      "image": "assets/uploads/cocoa-beans.jpg",
+      "imageAlt": "Illustrative photo of cocoa beans inside an opened cacao pod.",
+      "imageCredit": "Aude",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Cocoa_beans_in_cocoa_pod_at_El_Trapiche,_Costa_Rica.jpg",
+      "imageLicense": "CC BY-SA 3.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "priceCurrency": "USD",
+      "showPrice": false
+    },
+    {
+      "sku": "SPC-VAN-20",
+      "name": "Vanilla Beans",
+      "category": "Spices",
+      "unit": "kg",
+      "origin": "Origin and grade on request",
+      "description": "Contact the trade desk for vanilla bean grade, origin, packaging, and current availability.",
+      "image": "assets/uploads/vanilla-beans-user.jpg",
+      "imageAlt": "Vanilla bean pods.",
+      "priceCurrency": "USD",
+      "showPrice": false
+    },
+    {
+      "sku": "COC-WHL-21",
+      "name": "Whole Coconut",
+      "category": "Coconut",
+      "unit": "pcs",
+      "origin": "Origin and grade on request",
+      "description": "Contact the trade desk for coconut size, grade, packaging, and current availability.",
+      "image": "assets/uploads/coconut.jpg",
+      "imageAlt": "Illustrative photo of whole and cracked coconuts.",
+      "imageCredit": "Ivar Leidus",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Coconuts_-_single_and_cracked_open.jpg",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "priceCurrency": "USD",
+      "showPrice": false
+    },
+    {
+      "sku": "COC-DCF-08",
+      "name": "Desiccated Coconut Fine",
+      "category": "Coconut",
+      "unit": "kg",
+      "origin": "Riau • High Fat",
+      "description": "Pure white, finely grated desiccated coconut for bakery, confectionery, and food processing.",
+      "image": "assets/uploads/desiccated-coconut.jpg",
+      "imageAlt": "Fine white desiccated coconut in a bowl.",
+      "priceCurrency": "USD",
+      "showPrice": false
+    },
+    {
+      "sku": "COC-CHP-30",
+      "name": "Coconut Chips",
+      "category": "Coconut",
+      "unit": "kg",
+      "origin": "Origin and grade on request",
+      "description": "Coconut chips for wholesale and export inquiries. Contact the trade desk for cut, grade, packaging, and current availability.",
+      "image": "assets/uploads/coconut-chips.jpg",
+      "imageAlt": "White coconut chips in a bowl.",
+      "priceCurrency": "USD",
+      "showPrice": false
+    },
+    {
+      "sku": "COC-CPT-31",
+      "name": "Cocopeat Block (5 kg)",
+      "category": "Coconut",
+      "unit": "block (5 kg)",
+      "origin": "Origin and specifications on request",
+      "description": "Cocopeat compressed into 5 kg blocks. Contact the trade desk for specifications and current availability.",
+      "image": "assets/uploads/cocopeat-block.jpg",
+      "imageAlt": "Compressed cocopeat block.",
+      "priceCurrency": "USD",
+      "showPrice": false
+    },
+    {
+      "sku": "COC-HSK-36",
+      "name": "Coco Husk Chips",
+      "category": "Coconut",
+      "unit": "block",
+      "origin": "Origin and specifications on request",
+      "description": "Coco husk chips for wholesale and export inquiries. Contact the trade desk for chip size, block dimensions, weight, packaging, and current availability.",
+      "image": "assets/uploads/coco-husk-chips.png",
+      "imageAlt": "Coco husk chips packed into a compressed block.",
+      "priceCurrency": "USD",
+      "showPrice": false
+    },
+    {
+      "sku": "COC-FBR-32",
+      "name": "Coco Fibre Bale",
+      "category": "Coconut",
+      "unit": "bale",
+      "origin": "Origin and specifications on request",
+      "description": "Coconut fibre (coir) packed in bales. Contact the trade desk for bale size, weight, and current availability.",
+      "image": "assets/uploads/coco-fibre-bale.jpg",
+      "imageAlt": "Coco fibre compressed into a bale and tied with straps.",
+      "priceCurrency": "USD",
+      "showPrice": false
+    },
+    {
+      "sku": "COC-ROP-33",
+      "name": "Coco Fibre Rope",
+      "category": "Coconut",
+      "unit": "coil",
+      "origin": "Origin and specifications on request",
+      "description": "Coco fibre rope for wholesale and export inquiries. Contact the trade desk for diameter, length, and current availability.",
+      "image": "assets/uploads/coco-fibre-rope.jpg",
+      "imageAlt": "Natural coco fibre rope bundled in coils.",
+      "priceCurrency": "USD",
+      "showPrice": false
+    },
+    {
+      "sku": "COC-BRQ-34",
+      "name": "Coconut Shell Charcoal Briquettes",
+      "category": "Coconut",
+      "unit": "kg",
+      "origin": "Indonesia • Coconut Shell",
+      "description": "Coconut shell charcoal molded into briquettes for wholesale and export inquiries. Contact the trade desk for size, grade, packaging, and current availability.",
+      "image": "assets/uploads/coconut-charcoal-briquettes.jpg",
+      "imageAlt": "Coconut shell charcoal briquettes molded into blocks.",
+      "priceCurrency": "USD",
+      "showPrice": false
+    },
+    {
+      "sku": "COC-VCO-09",
+      "name": "Virgin Coconut Oil / VCO",
+      "category": "Coconut",
+      "unit": "bottle",
+      "origin": "Cold-Pressed • Pure",
+      "description": "Unrefined cold-pressed Virgin Coconut Oil retaining natural lauric acid and fresh coconut aroma.",
+      "image": "assets/uploads/coconut-oil.jpg",
+      "imageAlt": "Illustrative photo of coconut oil in a bottle beside coconuts.",
+      "imageCredit": "deadrat",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Coconut_oil_bottle_in_the_background_of_coconuts_from_Kaleeswari_Farm.jpg",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "priceCurrency": "USD",
+      "showPrice": false
+    },
+    {
+      "sku": "COC-CPR-10",
+      "name": "Dried Copra",
+      "category": "Coconut",
+      "unit": "kg",
+      "origin": "Indonesia • Milling Grade",
+      "description": "Sun-dried and kiln-dried coconut copra with high oil content for edible oil extraction.",
+      "image": "assets/uploads/copra.jpg",
+      "imageAlt": "Illustrative photo of dried coconut kernels (copra).",
+      "imageCredit": "Naithik Shetty",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Dried_Coconut_(Copra).jpg",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "priceCurrency": "USD",
+      "showPrice": false
+    },
+    {
+      "sku": "COC-CPW-22",
+      "name": "Coconut Powder",
+      "category": "Coconut",
+      "unit": "kg",
+      "origin": "Origin and grade on request",
+      "description": "Contact the trade desk for coconut powder specifications, packaging, and current availability.",
+      "image": "assets/uploads/coconut-powder.jpg",
+      "imageAlt": "Illustrative photo of white coconut milk powder.",
+      "imageCredit": "Valenzuela400",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Coconut_milk_powder_Primex_Coco_textureD.jpg",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "priceCurrency": "USD",
+      "showPrice": false
+    },
+    {
+      "sku": "COC-MIL-23",
+      "name": "Coconut Milk",
+      "category": "Coconut",
+      "unit": "L",
+      "origin": "Origin and grade on request",
+      "description": "Contact the trade desk for coconut milk specifications, packaging, and current availability.",
+      "image": "assets/uploads/coconut-milk.jpg",
+      "imageAlt": "Illustrative photo of coconut milk in a can and glass.",
+      "imageCredit": "Meursault2004",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Coconut_milk_from_can01.JPG",
+      "imageLicense": "CC BY-SA 3.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "priceCurrency": "USD",
+      "showPrice": false
+    },
+    {
+      "sku": "OTH-SUG-24",
+      "name": "Sugar",
+      "category": "Other Commodities",
+      "unit": "kg",
+      "origin": "Origin and grade on request",
+      "description": "Contact the trade desk for sugar grade, packaging, origin, and current availability.",
+      "image": "assets/uploads/sugar.jpg",
+      "imageAlt": "Illustrative photo of granulated sugar on a blue plate.",
+      "imageCredit": "User:Lcarsdata",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Sugar_on_a_blue_plate_(close_up).jpg",
+      "imageLicense": "CC BY-SA 3.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "priceCurrency": "USD",
+      "showPrice": false
+    },
+    {
+      "sku": "COC-CCB-11",
+      "name": "Coconut Shell Charcoal",
+      "category": "Coconut",
+      "unit": "kg",
+      "origin": "Indonesia • Low Ash",
+      "description": "Coconut shell charcoal for wholesale and export inquiries. Contact the trade desk for form, grade, packaging, and current availability.",
+      "image": "assets/uploads/coconut-charcoal.jpg",
+      "imageAlt": "Pieces of coconut shell charcoal.",
+      "priceCurrency": "USD",
+      "showPrice": false
+    },
+    {
+      "sku": "COL-4200-12",
+      "name": "Thermal Coal GAR 4200",
+      "category": "Coal",
+      "unit": "MT",
+      "origin": "Indonesia • GAR 4200",
+      "description": "Consistent-quality Indonesian thermal coal supplied in bulk Metric Tons for industrial boilers.",
+      "image": "",
+      "imageAlt": "",
+      "priceCurrency": "USD",
+      "showPrice": false
+    },
+    {
+      "sku": "COL-5500-13",
+      "name": "Thermal Coal GAR 5500",
+      "category": "Coal",
+      "unit": "MT",
+      "origin": "Indonesia • GAR 5500",
+      "description": "High-calorific Indonesian thermal coal suitable for power generation and heavy manufacturing.",
+      "image": "",
+      "imageAlt": "",
+      "priceCurrency": "USD",
+      "showPrice": false
+    },
+    {
+      "sku": "ELC-RIC-25",
+      "name": "Rice Cooker",
+      "category": "Electronics",
+      "unit": "pcs",
+      "origin": "Specifications on request",
+      "description": "Contact the trade desk for rice cooker capacity, voltage, and current availability.",
+      "image": "",
+      "imageAlt": "",
+      "priceCurrency": "USD",
+      "showPrice": false
+    },
+    {
+      "sku": "ELC-FAN-26",
+      "name": "Electric Fan",
+      "category": "Electronics",
+      "unit": "pcs",
+      "origin": "Specifications on request",
+      "description": "Contact the trade desk for fan type, size, voltage, and current availability.",
+      "image": "",
+      "imageAlt": "",
+      "priceCurrency": "USD",
+      "showPrice": false
+    },
+    {
+      "sku": "ELC-BLD-27",
+      "name": "Blender",
+      "category": "Electronics",
+      "unit": "pcs",
+      "origin": "Specifications on request",
+      "description": "Contact the trade desk for blender capacity, power, and current availability.",
+      "image": "",
+      "imageAlt": "",
+      "priceCurrency": "USD",
+      "showPrice": false
+    },
+    {
+      "sku": "ELC-OVN-28",
+      "name": "Oven",
+      "category": "Electronics",
+      "unit": "pcs",
+      "origin": "Specifications on request",
+      "description": "Contact the trade desk for oven type, capacity, voltage, and current availability.",
+      "image": "",
+      "imageAlt": "",
+      "priceCurrency": "USD",
+      "showPrice": false
+    },
+    {
+      "sku": "ELC-MIX-29",
+      "name": "Kitchen Mixer",
+      "category": "Electronics",
+      "unit": "pcs",
+      "origin": "Specifications on request",
+      "description": "Contact the trade desk for mixer type, capacity, and current availability.",
+      "image": "",
+      "imageAlt": "",
+      "priceCurrency": "USD",
+      "showPrice": false
+    },
+    {
+      "sku": "OTH-PPW-16",
+      "name": "PP Woven Sacks 50kg",
+      "category": "Others (DLL)",
+      "unit": "pcs",
+      "origin": "Export Packaging",
+      "description": "Durable 50kg polypropylene woven sacks for spices, copra, agricultural grains, and bulk cargo.",
+      "image": "",
+      "imageAlt": "",
+      "priceCurrency": "USD",
+      "showPrice": false
+    },
+    {
+      "sku": "OTH-PKS-17",
+      "name": "Palm Kernel Shells / PKS",
+      "category": "Others (DLL)",
+      "unit": "MT",
+      "origin": "Sumatra • Biomass Fuel",
+      "description": "High-calorific, low-moisture Palm Kernel Shells (PKS) for renewable biomass power generation.",
+      "image": "",
+      "imageAlt": "",
+      "priceCurrency": "USD",
+      "showPrice": false
+    },
+    {
+      "sku": "OTH-WPL-35",
+      "name": "Wood Pellets",
+      "category": "Others (DLL)",
+      "unit": "MT",
+      "origin": "Origin and specifications on request",
+      "description": "Wood pellets for biomass fuel and export inquiries. Contact the trade desk for feedstock, size, calorific value, moisture, packaging, and current availability.",
+      "image": "assets/uploads/wood-pellets.jpg",
+      "imageAlt": "Wood pellets held in hands over a pile of wood chips.",
+      "priceCurrency": "USD",
+      "showPrice": false
+    },
+    {
+      "sku": "SEA-DRY-37",
+      "name": "Indonesian Dry Fish",
+      "category": "Seafood",
+      "unit": "kg",
+      "origin": "Indonesia • Species and grade on request",
+      "description": "Indonesian dried fish for wholesale and export inquiries. Contact the trade desk for species, size, drying method, packaging, and current availability.",
+      "image": "assets/uploads/indonesian-dry-fish.jpg",
+      "imageAlt": "Assorted Indonesian dried fish, whole and split.",
+      "priceCurrency": "USD",
+      "showPrice": false
+    }
+  ],
+  "about": {
+    "eyebrow": "About PT. AGROBIZ GLOBAL INDO",
+    "title": "Bridging Indonesian & Sri Lankan Producers with Global Buyers",
+    "paragraphs": [
+      "Operating from Batam Island, Indonesia—minutes from Singapore's international shipping lanes—PT. AGROBIZ GLOBAL INDO specializes in direct sourcing, grading, and multi-commodity distribution.",
+      "By working directly with farmer cooperatives in Sumatra and Riau alongside established spice estates in Matale and Colombo, Sri Lanka, we ensure consistent quality, transparent documentation, and competitive wholesale pricing across spices, coconut derivatives, thermal coal, and industrial supplies."
+    ],
+    "stats": [
+      {
+        "value": "5+",
+        "label": "Core Commodity Divisions"
+      },
+      {
+        "value": "3 Currencies",
+        "label": "USD, IDR & LKR Billing"
+      }
+    ],
+    "advantages": [
+      {
+        "title": "Batam FTZ Advantage",
+        "description": "Fast consolidation and port access via Batam Free Trade Zone to Singapore, South Asia, Middle East, and Europe."
+      },
+      {
+        "title": "Direct Farmer Network",
+        "description": "Trusted collector and estate partnerships in Lampung, Riau, and Matale (Sri Lanka) eliminate unnecessary middlemen."
+      },
+      {
+        "title": "Warehouse Quality Control",
+        "description": "Every batch is inspected for grade, cleanliness, moisture level, and export-ready PP woven or carton packaging."
+      },
+      {
+        "title": "Responsive Trade Desk",
+        "description": "Direct WhatsApp communication with our Batam export desk for rapid quotations, samples, and shipment updates."
+      }
+    ]
+  },
+  "process": {
+    "eyebrow": "How We Work",
+    "title": "Simple 4-Step Export & Wholesale Process",
+    "steps": [
+      {
+        "title": "Send Product Inquiry",
+        "description": "Add items to your Quote Cart or message us on WhatsApp with desired quantities, grade, and destination port."
+      },
+      {
+        "title": "Quotation & Proforma",
+        "description": "Receive a tailored FOB/CIF quotation in USD, IDR, or LKR along with current stock availability and lead time."
+      },
+      {
+        "title": "Grading & Export Packing",
+        "description": "We sort, weigh, moisture-check, and pack your cargo in export-grade sacks, cartons, or bulk containers."
+      },
+      {
+        "title": "Dispatch & Documentation",
+        "description": "Complete commercial invoice, packing list, and phytosanitary/export paperwork dispatched from Batam Island."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Get In Touch",
+    "title": "Contact Our Trade Desk",
+    "description": "Ready to place a wholesale order or request container pricing? Reach us directly via WhatsApp, phone, or email.",
+    "formTitle": "Quick Export Inquiry",
+    "formDescription": "Fill in your details below to send a structured inquiry directly to our WhatsApp."
+  }
+}

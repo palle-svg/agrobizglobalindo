@@ -82,12 +82,8 @@
       "unit": "kg",
       "origin": "Sri Lanka • High Piperine",
       "description": "Sun-dried, bold-grain Sri Lankan black pepper prized for intense pungency and essential oil.",
-      "image": "assets/uploads/black-pepper.jpg",
-      "imageAlt": "Illustrative photo of black peppercorns.",
-      "imageCredit": "Xitop753",
-      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Black_Peppercorns.jpg",
-      "imageLicense": "CC BY-SA 4.0",
-      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "image": "assets/uploads/black-pepper-user.jpg",
+      "imageAlt": "Black peppercorns.",
       "priceCurrency": "USD",
       "showPrice": false
     },
@@ -148,6 +144,18 @@
       "description": "Dried turmeric for wholesale and export inquiries. Contact the trade desk for cut, grade, moisture, packaging, and current availability.",
       "image": "assets/uploads/dried-turmeric-user.png",
       "imageAlt": "Dried turmeric fingers.",
+      "priceCurrency": "USD",
+      "showPrice": false
+    },
+    {
+      "sku": "SPC-GAL-40",
+      "name": "Galangal (Kulanjan)",
+      "category": "Spices",
+      "unit": "kg",
+      "origin": "Indonesia • Specifications on request",
+      "description": "Dried galangal root for wholesale and export inquiries. Contact the trade desk for cut, grade, moisture, packaging, and current availability.",
+      "image": "assets/uploads/galangal-user.jpg",
+      "imageAlt": "Dried galangal roots.",
       "priceCurrency": "USD",
       "showPrice": false
     },

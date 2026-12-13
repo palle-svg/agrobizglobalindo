@@ -458,8 +458,8 @@
       "unit": "pcs",
       "origin": "Specifications on request",
       "description": "Contact the trade desk for oven type, capacity, voltage, and current availability.",
-      "image": "",
-      "imageAlt": "",
+      "image": "assets/uploads/oven-user.png",
+      "imageAlt": "Stainless-steel countertop electric oven.",
       "priceCurrency": "USD",
       "showPrice": false
     },

@@ -434,8 +434,8 @@
       "unit": "pcs",
       "origin": "Specifications on request",
       "description": "Contact the trade desk for fan type, size, voltage, and current availability.",
-      "image": "",
-      "imageAlt": "",
+      "image": "assets/uploads/electric-fan-user.png",
+      "imageAlt": "Black standing electric fan in a living room.",
       "priceCurrency": "USD",
       "showPrice": false
     },

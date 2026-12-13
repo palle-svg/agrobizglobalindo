@@ -422,8 +422,8 @@
       "unit": "pcs",
       "origin": "Specifications on request",
       "description": "Contact the trade desk for rice cooker capacity, voltage, and current availability.",
-      "image": "",
-      "imageAlt": "",
+      "image": "assets/uploads/rice-cooker-user.png",
+      "imageAlt": "Stainless-steel electric rice cooker with black handles and controls.",
       "priceCurrency": "USD",
       "showPrice": false
     },

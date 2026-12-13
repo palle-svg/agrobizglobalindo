@@ -158,8 +158,8 @@
       "unit": "kg",
       "origin": "Sumatra • Split / Whole",
       "description": "Well-cured Indonesian betel/areca nuts graded for moisture and clean cut for bulk export.",
-      "image": "assets/uploads/areca-nut.png",
-      "imageAlt": "Areca nuts in a person's hand.",
+      "image": "assets/uploads/areca-nut.jpg",
+      "imageAlt": "Whole areca nuts.",
       "priceCurrency": "USD",
       "showPrice": false
     },
@@ -336,6 +336,18 @@
       "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Dried_Coconut_(Copra).jpg",
       "imageLicense": "CC BY-SA 4.0",
       "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "priceCurrency": "USD",
+      "showPrice": false
+    },
+    {
+      "sku": "COC-CPK-39",
+      "name": "Copra Cake",
+      "category": "Coconut",
+      "unit": "kg",
+      "origin": "Indonesia • Specifications on request",
+      "description": "Copra cake for wholesale and export inquiries. Contact the trade desk for protein content, moisture, packaging, and current availability.",
+      "image": "assets/uploads/copra-cake.jpg",
+      "imageAlt": "Pieces of pressed copra cake.",
       "priceCurrency": "USD",
       "showPrice": false
     },

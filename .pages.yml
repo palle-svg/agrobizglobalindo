@@ -1,0 +1,227 @@
+media:
+  input: assets/uploads
+  output: /assets/uploads
+
+content:
+  - name: site
+    label: Website content
+    type: file
+    path: content/site.json
+    format: json
+    fields:
+      - name: site
+        label: Company details
+        type: object
+        fields:
+          - name: companyName
+            label: Company name
+            type: string
+            required: true
+          - name: location
+            label: Location
+            type: string
+          - name: whatsappDisplay
+            label: Phone / WhatsApp display
+            type: string
+          - name: whatsappNumber
+            label: WhatsApp number (digits only, with country code)
+            type: string
+          - name: email
+            type: string
+          - name: hours
+            label: Business hours
+            type: string
+      - name: hero
+        label: Home section
+        type: object
+        fields:
+          - name: eyebrow
+            label: Intro line
+            type: string
+          - name: title
+            label: Main heading
+            type: string
+            required: true
+          - name: description
+            type: text
+          - name: primaryButton
+            label: Primary button
+            type: string
+          - name: secondaryButton
+            label: Secondary button
+            type: string
+          - name: image
+            type: image
+          - name: imageAlt
+            label: Image description
+            type: string
+      - name: highlights
+        label: Home highlights
+        type: object
+        list: true
+        fields:
+          - name: title
+            type: string
+            required: true
+          - name: detail
+            type: text
+      - name: sections
+        label: Page layout
+        type: block
+        list: true
+        blockKey: type
+        blocks:
+          - name: home
+            label: Home
+            fields:
+              - name: visible
+                label: Show section
+                type: boolean
+          - name: products
+            label: Products
+            fields:
+              - name: visible
+                label: Show section
+                type: boolean
+          - name: about
+            label: About
+            fields:
+              - name: visible
+                label: Show section
+                type: boolean
+          - name: process
+            label: Export process
+            fields:
+              - name: visible
+                label: Show section
+                type: boolean
+          - name: contact
+            label: Contact
+            fields:
+              - name: visible
+                label: Show section
+                type: boolean
+      - name: catalog
+        label: Product catalog
+        type: object
+        fields:
+          - name: title
+            type: string
+          - name: description
+            type: text
+          - name: pricingNote
+            label: Pricing note
+            type: string
+          - name: searchPlaceholder
+            label: Search hint
+            type: string
+      - name: products
+        label: Products
+        type: object
+        list: true
+        fields:
+          - name: sku
+            label: Product code
+            type: string
+          - name: name
+            type: string
+            required: true
+          - name: category
+            type: string
+            required: true
+          - name: unit
+            label: Supply unit
+            type: string
+          - name: origin
+            label: Origin / grade
+            type: string
+          - name: description
+            type: text
+          - name: image
+            type: image
+          - name: imageAlt
+            label: Image description
+            type: string
+          - name: imageCredit
+            label: Photo creator
+            type: string
+            description: Required attribution for the selected image.
+          - name: imageCreditUrl
+            label: Photo source URL
+            type: string
+            description: Link to the image's source page.
+          - name: imageLicense
+            label: Photo license
+            type: string
+            description: Include the license name, such as CC BY-SA 4.0.
+          - name: imageLicenseUrl
+            label: Photo license URL
+            type: string
+          - name: price
+            type: number
+            description: Leave blank to keep the price hidden.
+          - name: priceCurrency
+            label: Price currency
+            type: string
+          - name: showPrice
+            label: Show price publicly
+            type: boolean
+      - name: about
+        label: About the company
+        type: object
+        fields:
+          - name: eyebrow
+            type: string
+          - name: title
+            type: string
+          - name: paragraphs
+            type: text
+            list: true
+          - name: stats
+            label: Company highlights
+            type: object
+            list: true
+            fields:
+              - name: value
+                type: string
+              - name: label
+                type: string
+          - name: advantages
+            label: Trade advantages
+            type: object
+            list: true
+            fields:
+              - name: title
+                type: string
+              - name: description
+                type: text
+      - name: process
+        label: Export process
+        type: object
+        fields:
+          - name: eyebrow
+            type: string
+          - name: title
+            type: string
+          - name: steps
+            type: object
+            list: true
+            fields:
+              - name: title
+                type: string
+              - name: description
+                type: text
+      - name: contact
+        label: Contact section
+        type: object
+        fields:
+          - name: eyebrow
+            type: string
+          - name: title
+            type: string
+          - name: description
+            type: text
+          - name: formTitle
+            type: string
+          - name: formDescription
+            type: text

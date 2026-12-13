@@ -466,8 +466,8 @@
       "unit": "pcs",
       "origin": "Specifications on request",
       "description": "Contact the trade desk for mixer type, capacity, and current availability.",
-      "image": "",
-      "imageAlt": "",
+      "image": "assets/uploads/kitchen-mixer-user.png",
+      "imageAlt": "Electric hand mixer with stainless-steel beaters.",
       "priceCurrency": "USD",
       "showPrice": false
     },

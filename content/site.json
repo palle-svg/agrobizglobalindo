@@ -528,6 +528,18 @@
       "showPrice": false
     },
     {
+      "sku": "OTH-DAM-41",
+      "name": "Damar Batu",
+      "category": "Others (DLL)",
+      "unit": "kg",
+      "origin": "Indonesia • Specifications on request",
+      "description": "Damar Batu resin for wholesale and export inquiries. Contact the trade desk for grade, size, packaging, origin, and current availability.",
+      "image": "assets/uploads/damar-batu.jpg",
+      "imageAlt": "Pieces of natural Damar Batu resin.",
+      "priceCurrency": "USD",
+      "showPrice": false
+    },
+    {
       "sku": "SEA-DRY-37",
       "name": "Indonesian Dry Fish",
       "category": "Seafood",

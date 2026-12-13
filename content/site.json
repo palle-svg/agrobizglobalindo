@@ -476,6 +476,18 @@
       "showPrice": false
     },
     {
+      "sku": "ELC-JEX-42",
+      "name": "Juice Extractor",
+      "category": "Electronics",
+      "unit": "pcs",
+      "origin": "Specifications on request",
+      "description": "Contact the trade desk for juice extractor capacity, power, voltage, and current availability.",
+      "image": "assets/uploads/juice-extractor-user.png",
+      "imageAlt": "Stainless-steel electric juice extractor with a juice pitcher.",
+      "priceCurrency": "USD",
+      "showPrice": false
+    },
+    {
       "sku": "OTH-PPW-16",
       "name": "PP Woven Sacks 50kg",
       "category": "Others (DLL)",

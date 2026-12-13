@@ -494,8 +494,8 @@
       "unit": "pcs",
       "origin": "Export Packaging",
       "description": "Durable 50kg polypropylene woven sacks for spices, copra, agricultural grains, and bulk cargo.",
-      "image": "",
-      "imageAlt": "",
+      "image": "assets/uploads/pp-woven-sacks-50kg-user.png",
+      "imageAlt": "Stacks of polypropylene woven sacks in a warehouse.",
       "priceCurrency": "USD",
       "showPrice": false
     },

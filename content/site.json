@@ -446,8 +446,8 @@
       "unit": "pcs",
       "origin": "Specifications on request",
       "description": "Contact the trade desk for blender capacity, power, and current availability.",
-      "image": "",
-      "imageAlt": "",
+      "image": "assets/uploads/blender-user.png",
+      "imageAlt": "Stainless-steel countertop blender with a clear blending jug.",
       "priceCurrency": "USD",
       "showPrice": false
     },

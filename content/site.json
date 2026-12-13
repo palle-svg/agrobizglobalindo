@@ -398,8 +398,8 @@
       "unit": "MT",
       "origin": "Indonesia • GAR 4200",
       "description": "Consistent-quality Indonesian thermal coal supplied in bulk Metric Tons for industrial boilers.",
-      "image": "",
-      "imageAlt": "",
+      "image": "assets/uploads/coal-gar-4200-user.png",
+      "imageAlt": "A large pile of Indonesian thermal coal at a stockyard.",
       "priceCurrency": "USD",
       "showPrice": false
     },

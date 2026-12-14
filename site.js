@@ -48,6 +48,11 @@
       if (value !== undefined && value !== null) element.textContent = value;
     });
 
+    document.querySelectorAll("[data-bind-logo]").forEach((element) => {
+      const value = element.dataset.bindLogo.split(".").reduce((object, key) => object?.[key], content);
+      if (value) element.src = mediaUrl(value);
+    });
+
     document.title = `${content.site.companyName} — Spices, Coconut, Coal & Global Commodities`;
     document.querySelector('meta[name="description"]').content = content.hero.description;
     byId("email-link").href = `mailto:${content.site.email}`;

@@ -20,6 +20,9 @@ content:
           - name: location
             label: Location
             type: string
+          - name: logo
+            label: Company logo
+            type: image
           - name: whatsappDisplay
             label: Phone / WhatsApp display
             type: string

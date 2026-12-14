@@ -36,6 +36,7 @@ a { color: inherit; }
 
 .site-header { position: sticky; z-index: 10; top: 0; display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; min-height: 76px; padding: .8rem max(4vw, calc((100vw - 1200px) / 2)); border-bottom: 1px solid rgba(220, 229, 223, .85); background: rgba(251, 252, 250, .96); }
 .brand { display: inline-flex; align-items: center; gap: .7rem; color: var(--forest-deep); text-decoration: none; }
+.brand-logo { display: block; width: auto; height: 54px; object-fit: contain; }
 .brand-mark { display: grid; width: 40px; height: 40px; place-items: center; border-radius: 12px 12px 12px 3px; color: var(--amber); background: var(--forest); font-size: 1.2rem; font-weight: 900; }
 .brand strong, .brand small { display: block; }
 .brand strong { font-size: .77rem; letter-spacing: .025em; }
@@ -195,7 +196,8 @@ a { color: inherit; }
 .toast.is-visible { opacity: 1; transform: translateY(0); }
 
 @media (max-width: 900px) {
-  .site-header { padding-right: 1.25rem; padding-left: 1.25rem; }
+  .site-header { gap: .6rem; padding-right: 1.25rem; padding-left: 1.25rem; }
+  .brand-logo { height: 44px; }
   .menu-toggle { display: inline-flex; }
   .primary-nav { position: absolute; top: calc(100% + 1px); right: 0; left: 0; display: none; align-items: stretch; padding: .8rem 1.25rem 1rem; border-bottom: 1px solid var(--line); background: var(--paper); box-shadow: 0 14px 20px rgba(5,46,37,.08); }
   .primary-nav.is-open { display: flex; flex-direction: column; }
@@ -207,6 +209,7 @@ a { color: inherit; }
   .catalog, .process { padding: 4.5rem 1.5rem; }
 }
 @media (max-width: 650px) {
+  .brand-logo { display: none; }
   .hero { display: block; min-height: 0; padding: 3.6rem 1.15rem 1rem; }
   .hero h1 { font-size: clamp(2.35rem, 11vw, 3.25rem); }
   .hero-description { font-size: .92rem; }

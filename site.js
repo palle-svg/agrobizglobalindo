@@ -342,10 +342,13 @@
       }
       const form = new FormData(event.currentTarget);
       const items = state.cart.map((item, index) => `${index + 1}. ${item.name} (${item.sku}) — Qty: ${item.qty} ${item.unit}`).join("\n");
+      const company = form.get("company") || "Not specified";
+      const remarks = String(form.get("remarks") || "").trim();
+      const remarksLine = remarks ? `Remarks / requirements: ${remarks}\n` : "";
       const subject = `Export quote request — ${state.content.site.companyName}`;
-      const message = `EXPORT QUOTE REQUEST — ${state.content.site.companyName}\nBuyer / Company: ${form.get("buyer")}\nDestination: ${form.get("destination") || "Not specified"}\nPreferred currency: ${form.get("currency")}\n------------------------\n${items}\n------------------------\nPlease send your best quotation and lead time.`;
+      const message = `EXPORT QUOTE REQUEST — ${state.content.site.companyName}\nName: ${form.get("buyer")}\nCompany: ${company}\nDestination: ${form.get("destination") || "Not specified"}\nPreferred currency: ${form.get("currency")}\n${remarksLine}------------------------\n${items}\n------------------------\nPlease send your best quotation and lead time.`;
       if (event.submitter?.dataset.channel === "email") openEmail(subject, message);
-      else openWhatsApp(`*EXPORT QUOTE REQUEST — ${state.content.site.companyName}*\nBuyer / Company: *${form.get("buyer")}*\nDestination: ${form.get("destination") || "Not specified"}\nPreferred currency: *${form.get("currency")}*\n------------------------\n${items}\n------------------------\nPlease send your best quotation & lead time.`);
+      else openWhatsApp(`*EXPORT QUOTE REQUEST — ${state.content.site.companyName}*\nName: *${form.get("buyer")}*\nCompany: ${company}\nDestination: ${form.get("destination") || "Not specified"}\nPreferred currency: ${form.get("currency")}\n${remarksLine}------------------------\n${items}\n------------------------\nPlease send your best quotation & lead time.`);
     });
 
     const menuButton = byId("menu-toggle");

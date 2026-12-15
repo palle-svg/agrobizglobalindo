@@ -255,7 +255,7 @@
     else state.cart.push({ sku, name: product.name, unit: product.unit, qty: product.unit === "MT" ? 10 : 100 });
     renderCart();
     renderProducts();
-    notify(`${product.name} added to your quote.`);
+    notify(`${product.name} added. Tap Quote cart to review and send your request.`);
   }
 
   function bindEvents() {

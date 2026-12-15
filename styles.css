@@ -196,7 +196,8 @@ a { color: inherit; }
 .cart-form-fields label { min-width: 0; margin-bottom: .45rem; }
 .cart-form-fields .cart-remarks { grid-column: 1 / -1; }
 .cart-form textarea { width: 100%; min-height: 72px; padding: .65rem .7rem; border: 1px solid #d5e0d8; border-radius: 5px; color: var(--ink); background: white; font: inherit; font-size: .83rem; resize: vertical; }
-.cart-form-actions { display: grid; flex: 0 0 auto; grid-template-columns: 1fr 1fr; gap: .55rem; }
+.cart-form-actions { display: grid; flex: 0 0 auto; grid-template-columns: auto repeat(2, minmax(0, 1fr)); align-items: center; gap: .55rem; }
+.cart-send-label { color: var(--muted); font-size: .78rem; font-weight: 750; }
 .cart-form-actions .button { min-height: 44px; padding: .6rem .45rem; font-size: .78rem; }
 .cart-form-actions .button[data-channel="email"] { border-color: #c9ded1; color: var(--forest); background: var(--green-pale); }
 .cart-form-actions .button[data-channel="email"]:hover { background: #d9ede1; }

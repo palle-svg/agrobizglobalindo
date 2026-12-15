@@ -46,6 +46,7 @@
           <div class="hero-actions">
             <a class="button button-primary" href="#products" data-bind="hero.primaryButton"></a>
             <button class="button button-outline" type="button" data-action="direct-whatsapp" data-bind="hero.secondaryButton"></button>
+            <button class="button button-outline" type="button" data-action="direct-email">Email us</button>
           </div>
           <div class="hero-rule"><span></span><span></span><span></span></div>
         </div>
@@ -128,8 +129,9 @@
             </select>
           </label>
           <label>What are you looking for?<textarea name="message" rows="4" required></textarea></label>
-          <button class="button button-primary button-wide" type="submit">Send inquiry via WhatsApp</button>
-          <p class="form-note">Your message opens in WhatsApp for you to review before sending.</p>
+          <button class="button button-primary button-wide" type="submit" data-channel="whatsapp">Send inquiry via WhatsApp</button>
+          <button class="button button-outline button-wide" type="submit" data-channel="email">Send inquiry via email</button>
+          <p class="form-note">Your message opens in your chosen app for you to review and send.</p>
         </form>
       </section>
     </main>
@@ -156,7 +158,8 @@
         <label>Preferred currency
           <select name="currency"><option>USD</option><option>IDR</option><option>LKR</option></select>
         </label>
-        <button class="button button-primary button-wide" type="submit">Send quote request via WhatsApp</button>
+        <button class="button button-primary button-wide" type="submit" data-channel="whatsapp">Send quote request via WhatsApp</button>
+        <button class="button button-outline button-wide" type="submit" data-channel="email">Send quote request via email</button>
       </form>
     </aside>
     <div id="toast" class="toast" role="status" aria-live="polite"></div>

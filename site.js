@@ -209,14 +209,37 @@
       list.innerHTML = '<p class="cart-empty">Your quote list is empty.<br>Add products from the catalog to prepare an inquiry.</p>';
       return;
     }
-    list.innerHTML = state.cart.map((item) => `
-      <div class="cart-item">
-        <div><strong>${escapeHtml(item.name)}</strong><small>${escapeHtml(item.sku)} · ${escapeHtml(item.unit)}</small></div>
-        <label class="visually-hidden" for="qty-${escapeHtml(item.sku)}">Quantity for ${escapeHtml(item.name)}</label>
-        <input id="qty-${escapeHtml(item.sku)}" type="number" min="1" step="any" value="${escapeHtml(item.qty)}" data-action="quantity" data-sku="${escapeHtml(item.sku)}">
-        <button class="remove-item" type="button" data-action="remove" data-sku="${escapeHtml(item.sku)}">Remove</button>
-      </div>
-    `).join("");
+    list.innerHTML = state.cart.map((item) => {
+      const sku = escapeHtml(item.sku);
+      const isWeightBased = isWeightUnit(item.unit);
+      const unitControl = isWeightBased ? `
+        <label class="visually-hidden" for="unit-${sku}">Unit for ${escapeHtml(item.name)}</label>
+        <select id="unit-${sku}" data-action="unit" data-sku="${sku}">
+          <option value="kg" ${item.unit.toLowerCase() === "kg" ? "selected" : ""}>KG</option>
+          <option value="MT" ${item.unit.toUpperCase() === "MT" ? "selected" : ""}>MT</option>
+        </select>
+      ` : "";
+      return `
+        <div class="cart-item">
+          <div><strong>${escapeHtml(item.name)}</strong><small>${sku}${isWeightBased ? "" : ` · ${escapeHtml(item.unit)}`}</small></div>
+          <div class="cart-quantity-control">
+            <label class="visually-hidden" for="qty-${sku}">Quantity for ${escapeHtml(item.name)}</label>
+            <input id="qty-${sku}" type="number" min="${isWeightBased ? "0.000001" : "1"}" step="any" value="${escapeHtml(item.qty)}" data-action="quantity" data-sku="${sku}">
+            ${unitControl}
+          </div>
+          <button class="remove-item" type="button" data-action="remove" data-sku="${sku}">Remove</button>
+        </div>
+      `;
+    }).join("");
+  }
+
+  function isWeightUnit(unit) {
+    return ["kg", "mt"].includes(String(unit).toLowerCase());
+  }
+
+  function convertWeightQuantity(quantity, fromUnit, toUnit) {
+    if (fromUnit.toUpperCase() === toUnit.toUpperCase()) return quantity;
+    return Number((fromUnit.toLowerCase() === "kg" ? quantity / 1000 : quantity * 1000).toPrecision(12));
   }
 
   function notify(message) {
@@ -312,11 +335,17 @@
     });
 
     document.addEventListener("change", (event) => {
-      if (event.target.dataset.action !== "quantity") return;
+      const action = event.target.dataset.action;
       const item = state.cart.find((row) => row.sku === event.target.dataset.sku);
-      const quantity = Number(event.target.value);
-      if (item) item.qty = Number.isFinite(quantity) && quantity > 0 ? quantity : 1;
-      event.target.value = String(item?.qty || 1);
+      if (action === "quantity") {
+        const quantity = Number(event.target.value);
+        if (item) item.qty = Number.isFinite(quantity) && quantity > 0 ? quantity : 1;
+        event.target.value = String(item?.qty || 1);
+      } else if (action === "unit" && item && isWeightUnit(item.unit) && isWeightUnit(event.target.value)) {
+        item.qty = convertWeightQuantity(item.qty, item.unit, event.target.value);
+        item.unit = event.target.value;
+        event.target.closest(".cart-item").querySelector('[data-action="quantity"]').value = String(item.qty);
+      }
     });
 
     byId("catalog-search").addEventListener("input", (event) => {

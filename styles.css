@@ -126,7 +126,7 @@ a { color: inherit; }
 .product-bottom { padding-top: .75rem; border-top: 1px solid #edf1ed; }
 .product-unit { display: flex; justify-content: space-between; gap: .5rem; margin-bottom: .65rem; color: #68756e; font-size: .68rem; }
 .product-price { margin: .15rem 0 .65rem; color: var(--forest); font-size: .9rem; font-weight: 850; }
-.product-actions { display: grid; grid-template-columns: 1fr 1fr; gap: .4rem; }
+.product-actions { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .4rem; }
 .product-actions .button { min-height: 36px; padding: .45rem .35rem; font-size: .68rem; }
 .button-inquire { border-color: #c9ded1; color: var(--forest); background: var(--green-pale); }
 .button-inquire:hover { background: #d9ede1; }

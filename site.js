@@ -187,7 +187,8 @@
           ${priceMarkup(product)}
           <div class="product-actions">
             <button class="button button-primary" type="button" data-action="add" data-sku="${escapeHtml(product.sku)}">${inCart ? "In quote" : "Add quote"}</button>
-            <button class="button button-inquire" type="button" data-action="product-inquiry" data-sku="${escapeHtml(product.sku)}">Inquire</button>
+            <button class="button button-inquire" type="button" data-action="product-inquiry" data-sku="${escapeHtml(product.sku)}">WhatsApp</button>
+            <button class="button button-outline" type="button" data-action="product-email-inquiry" data-sku="${escapeHtml(product.sku)}">Email</button>
           </div>
         </div>
       </article>
@@ -235,6 +236,15 @@
     window.open(`https://wa.me/${number}?text=${encodeURIComponent(message)}`, "_blank", "noopener");
   }
 
+  function openEmail(subject, message) {
+    const email = String(state.content.site.email || "").trim();
+    if (!email) {
+      notify("Email address is not set. Please contact the site owner.");
+      return;
+    }
+    window.location.href = `mailto:${email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(message)}`;
+  }
+
   function toggleCart(open) {
     const cart = byId("quote-cart");
     if (open) state.cartReturnFocus = document.activeElement;
@@ -275,12 +285,23 @@
         } else if (action.dataset.action === "product-inquiry") {
           const product = state.content.products.find((item) => item.sku === action.dataset.sku);
           if (product) openWhatsApp(`Hello ${state.content.site.companyName},\n\nI would like to request a wholesale/export quote for:\n• ${product.name} (${product.sku})\n• Unit: ${product.unit}\n\nPlease share your best price and availability.`);
+        } else if (action.dataset.action === "product-email-inquiry") {
+          const product = state.content.products.find((item) => item.sku === action.dataset.sku);
+          if (product) openEmail(
+            `Wholesale/export quote request — ${product.name}`,
+            `Hello ${state.content.site.companyName},\n\nI would like to request a wholesale/export quote for:\n- ${product.name} (${product.sku})\n- Unit: ${product.unit}\n\nPlease share your best price and availability.`
+          );
         } else if (action.dataset.action === "open-cart") {
           toggleCart(true);
         } else if (action.dataset.action === "close-cart") {
           toggleCart(false);
         } else if (action.dataset.action === "direct-whatsapp") {
           openWhatsApp(`Hello ${state.content.site.companyName}, I would like to inquire about your wholesale and export commodities.`);
+        } else if (action.dataset.action === "direct-email") {
+          openEmail(
+            `Wholesale and export inquiry — ${state.content.site.companyName}`,
+            `Hello ${state.content.site.companyName},\n\nI would like to inquire about your wholesale and export commodities.`
+          );
         }
       }
       if (event.target.id === "cart-backdrop") toggleCart(false);
@@ -306,8 +327,11 @@
     byId("inquiry-form").addEventListener("submit", (event) => {
       event.preventDefault();
       const form = new FormData(event.currentTarget);
-      const message = `*WEBSITE INQUIRY — ${state.content.site.companyName}*\nName: *${form.get("name")}*\nCompany: ${form.get("company") || "Not specified"}\nDestination: ${form.get("destination") || "Not specified"}\nPreferred currency: ${form.get("currency")}\n\n${form.get("message")}`;
-      openWhatsApp(message);
+      const channel = event.submitter?.dataset.channel;
+      const subject = `Website inquiry — ${state.content.site.companyName}`;
+      const message = `WEBSITE INQUIRY — ${state.content.site.companyName}\nName: ${form.get("name")}\nCompany: ${form.get("company") || "Not specified"}\nDestination: ${form.get("destination") || "Not specified"}\nPreferred currency: ${form.get("currency")}\n\n${form.get("message")}`;
+      if (channel === "email") openEmail(subject, message);
+      else openWhatsApp(`*${message.split("\n")[0]}*\nName: *${form.get("name")}*\nCompany: ${form.get("company") || "Not specified"}\nDestination: ${form.get("destination") || "Not specified"}\nPreferred currency: ${form.get("currency")}\n\n${form.get("message")}`);
     });
 
     byId("cart-form").addEventListener("submit", (event) => {
@@ -318,7 +342,10 @@
       }
       const form = new FormData(event.currentTarget);
       const items = state.cart.map((item, index) => `${index + 1}. ${item.name} (${item.sku}) — Qty: ${item.qty} ${item.unit}`).join("\n");
-      openWhatsApp(`*EXPORT QUOTE REQUEST — ${state.content.site.companyName}*\nBuyer / Company: *${form.get("buyer")}*\nDestination: ${form.get("destination") || "Not specified"}\nPreferred currency: *${form.get("currency")}*\n------------------------\n${items}\n------------------------\nPlease send your best quotation & lead time.`);
+      const subject = `Export quote request — ${state.content.site.companyName}`;
+      const message = `EXPORT QUOTE REQUEST — ${state.content.site.companyName}\nBuyer / Company: ${form.get("buyer")}\nDestination: ${form.get("destination") || "Not specified"}\nPreferred currency: ${form.get("currency")}\n------------------------\n${items}\n------------------------\nPlease send your best quotation and lead time.`;
+      if (event.submitter?.dataset.channel === "email") openEmail(subject, message);
+      else openWhatsApp(`*EXPORT QUOTE REQUEST — ${state.content.site.companyName}*\nBuyer / Company: *${form.get("buyer")}*\nDestination: ${form.get("destination") || "Not specified"}\nPreferred currency: *${form.get("currency")}*\n------------------------\n${items}\n------------------------\nPlease send your best quotation & lead time.`);
     });
 
     const menuButton = byId("menu-toggle");

@@ -153,13 +153,19 @@
       </div>
       <div id="cart-items" class="cart-items"></div>
       <form id="cart-form" class="cart-form">
-        <label>Your name / company <span aria-hidden="true">*</span><input name="buyer" required></label>
-        <label>Destination port / city<input name="destination" placeholder="e.g. Singapore, Colombo, Dubai"></label>
-        <label>Preferred currency
-          <select name="currency"><option>USD</option><option>IDR</option><option>LKR</option></select>
-        </label>
-        <button class="button button-primary button-wide" type="submit" data-channel="whatsapp">Send quote request via WhatsApp</button>
-        <button class="button button-outline button-wide" type="submit" data-channel="email">Send quote request via email</button>
+        <div class="cart-form-fields">
+          <label>Your name <span aria-hidden="true">*</span><input name="buyer" required autocomplete="name"></label>
+          <label>Company name<input name="company" autocomplete="organization"></label>
+          <label>Destination port / city<input name="destination" placeholder="e.g. Singapore, Colombo, Dubai"></label>
+          <label>Preferred currency
+            <select name="currency"><option>USD</option><option>IDR</option><option>LKR</option></select>
+          </label>
+          <label class="cart-remarks">Remarks / requirements<textarea name="remarks" rows="3" placeholder="Optional details about grade, packaging, or delivery"></textarea></label>
+        </div>
+        <div class="cart-form-actions">
+          <button class="button button-primary" type="submit" data-channel="whatsapp">Send via WhatsApp</button>
+          <button class="button button-outline" type="submit" data-channel="email">Send via email</button>
+        </div>
       </form>
     </aside>
     <div id="toast" class="toast" role="status" aria-live="polite"></div>

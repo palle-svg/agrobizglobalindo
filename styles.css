@@ -57,6 +57,9 @@ a { color: inherit; }
 .button-quiet:hover { border-color: #9eb9a8; background: var(--green-pale); }
 .button-small { min-height: 38px; }
 .button-wide { width: 100%; }
+.floating-cart { position: fixed; z-index: 11; right: max(1rem, env(safe-area-inset-right)); bottom: max(1rem, env(safe-area-inset-bottom)); display: none; min-height: 48px; border-radius: 999px; box-shadow: 0 8px 24px rgba(5, 46, 37, .22); }
+body.cart-floating-visible #floating-cart { display: inline-flex; }
+body.cart-floating-visible #header-cart { visibility: hidden; }
 
 .page-section { scroll-margin-top: 5rem; }
 .hero { position: relative; display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(300px, .9fr); align-items: center; gap: 2rem; min-height: 570px; padding: 5.6rem max(6vw, calc((100vw - 1120px) / 2)) 2rem; overflow: hidden; color: white; background: var(--forest-deep); }
@@ -205,6 +208,7 @@ a { color: inherit; }
 .cart-form-actions .button[data-channel="email"]:hover { background: #d9ede1; }
 .toast { position: fixed; z-index: 30; right: 1rem; bottom: 1rem; max-width: min(360px, calc(100vw - 2rem)); padding: .8rem 1rem; border-radius: 6px; color: white; background: var(--forest); box-shadow: var(--shadow); font-size: .8rem; opacity: 0; pointer-events: none; transform: translateY(8px); transition: opacity .16s ease, transform .16s ease; }
 .toast.is-visible { opacity: 1; transform: translateY(0); }
+body.cart-floating-visible .toast { bottom: 4.7rem; }
 
 @media (max-width: 900px) {
   .site-header { gap: .6rem; padding-right: 1.25rem; padding-left: 1.25rem; }

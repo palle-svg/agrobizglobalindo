@@ -203,7 +203,9 @@
   }
 
   function renderCart() {
-    byId("header-cart-count").textContent = String(state.cart.length);
+    const count = String(state.cart.length);
+    byId("header-cart-count").textContent = count;
+    byId("floating-cart-count").textContent = count;
     const list = byId("cart-items");
     if (!state.cart.length) {
       list.innerHTML = '<p class="cart-empty">Your quote list is empty.<br>Add products from the catalog to prepare an inquiry.</p>';
@@ -276,8 +278,19 @@
     cart.setAttribute("aria-hidden", String(!open));
     cart.inert = !open;
     document.body.classList.toggle("cart-open", open);
+    updateFloatingCart();
     if (open) cart.querySelector("input, button")?.focus();
-    else state.cartReturnFocus?.focus?.();
+    else {
+      const returnFocus = state.cartReturnFocus;
+      const isHidden = returnFocus && getComputedStyle(returnFocus).visibility === "hidden";
+      if (isHidden) byId("floating-cart").focus();
+      else returnFocus?.focus?.();
+    }
+  }
+
+  function updateFloatingCart() {
+    const showFloatingCart = window.scrollY > 140 && !document.body.classList.contains("cart-open");
+    document.body.classList.toggle("cart-floating-visible", showFloatingCart);
   }
 
   function addProduct(sku) {
@@ -292,6 +305,9 @@
   }
 
   function bindEvents() {
+    window.addEventListener("scroll", updateFloatingCart, { passive: true });
+    updateFloatingCart();
+
     document.addEventListener("click", (event) => {
       const action = event.target.closest("[data-action]");
       if (action) {

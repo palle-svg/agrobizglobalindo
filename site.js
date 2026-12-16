@@ -381,7 +381,13 @@
       const opened = event.submitter?.dataset.channel === "email"
         ? openEmail(subject, message)
         : openWhatsApp(`*EXPORT QUOTE REQUEST — ${state.content.site.companyName}*\nName: *${form.get("buyer")}*\nCompany: ${company}\nDestination: ${form.get("destination") || "Not specified"}\nPreferred currency: ${form.get("currency")}\n${remarksLine}------------------------\n${items}\n------------------------\nPlease send your best quotation & lead time.`);
-      if (opened) toggleCart(false);
+      if (opened) {
+        state.cart = [];
+        event.currentTarget.reset();
+        renderCart();
+        renderProducts();
+        toggleCart(false);
+      }
     });
 
     const menuButton = byId("menu-toggle");
